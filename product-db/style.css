@@ -1,0 +1,23 @@
+body{
+    font-family: Arial, Helvetica, sans-serif;
+    padding: 20px;
+}
+.controls{
+    margin-bottom: 15px;
+
+}
+input,select,button{
+    padding: 6px;
+    margin-right: 5px;
+}
+.product{
+    border: 1px solid #ccc;
+    padding: 8px;
+    margin-bottom: 5px;
+    display: flex;
+    justify-content: space-between;
+
+}
+#pagination button{
+    margin: 3px;
+}
