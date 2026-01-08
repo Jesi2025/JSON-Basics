@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Offline Task Manager (IndexedDB)</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h2>🗂 Offline Task Manager</h2>
+
+<div id="status"></div>
+
+<div class="form">
+  <input id="title" placeholder="Task Title">
+  <input id="project" placeholder="Project / Category">
+  <input id="dueDate" type="date">
+  <select id="priority">
+    <option>Low</option>
+    <option>Medium</option>
+    <option>High</option>
+  </select>
+  <textarea id="description" placeholder="Description"></textarea>
+  <input type="file" id="file">
+  <button onclick="addTask()">Add Task</button>
+</div>
+
+<hr>
+
+<input id="search" placeholder="Search tasks">
+
+<button onclick="backupDB()">Backup</button>
+<input type="file" onchange="restoreDB(event)">
+
+<div id="taskList"></div>
+
+<script src="script.js"></script>
+</body>
+</html>
