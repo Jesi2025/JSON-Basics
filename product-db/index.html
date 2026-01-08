@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Product Database</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h2>Product Database Manager</h2>
+
+
+    <div class="controls">
+        <input type="text" id="searchInput" placeholder="Search by name or category">
+   
+    <select id="categoryFilter">
+        <option value="">All categories</option>
+        <option value="Electronics">Electronics</option>
+        <option value="Clothing">Clothing</option>
+        <option value="Furniture">Furniture</option>
+    </select>
+
+    <select id="sortPrice">
+        <option value="">Sort by Price</option>
+        <option value="low">Low -> High</option>
+        <option value="high">High -> Low</option>
+    </select>
+
+    <button onclick="deleteSelected()">Delete Selected</button>
+    <button onclick="exportData()">Export</button>
+    </div>
+
+
+<div id="stats"></div>
+
+<div id="productList"></div>
+
+<div id="pagination"></div>
+
+<script src="script.js"></script>
+
+
+    
+</body>
+</html>

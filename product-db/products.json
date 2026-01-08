@@ -1,0 +1,12 @@
+[
+
+{"id":1,"name":"Laptop","category":"Electronics","price":45000,"rating":4.5},
+{"id":2,"name":"Mobile","category":"Electronics","price":25000,"rating":4.2},
+{"id":3,"name":"Shirt", "category":"Clothing","price":1200,"rating":4.0},
+{"id":4,"name":"Sofa","category":"Furniture","price":15000,"rating":3.5},
+{"id":5,"name":"Kurti","category":"Clothing","price":2000,"rating":4},
+{"id":6,"name":"Dinning Table","category":"Furniture","price":18000,"rating":4.3} 
+
+
+
+]
